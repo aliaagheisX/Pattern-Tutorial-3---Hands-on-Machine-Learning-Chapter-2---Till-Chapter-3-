@@ -1,6 +1,6 @@
 ## Reference
 
-* hands on machine learning (Chapter 2 and 3)
+* hands on machine learning (Chapter 2 and 3, 4)
 * [Essam tutorials](https://github.com/EssamWisam/Applied-Machine-Learning-CU)
 
 ## Folder Structure
@@ -70,7 +70,6 @@ both are used to inject inside prompts, agents fast
 ## 3. Classification
 
 ### 3.1. [Binary Classifier Notebook](nbs/03_binary_clfs.ipynb)
-> CAN BE SKIPPED
 - ``MINST`` Dataset
 - More on Cross Validation
 - More metrics (Precision, Recall, ROC Curve)
@@ -79,12 +78,14 @@ both are used to inject inside prompts, agents fast
 - Some notes on how to handle inbalanced dataset
 
 ### 3.2. [Multi Classifier Notebook](nbs/04_multiclass_clfs.ipynb)
+> CAN BE SKIPPED
 - Know more about `OvO`(one versus one) or `OvR`(one versus rest) 
 - How to analyze Error that made by model
 - Some notes on `SVM` (support vector machine)
     - it scale poorly with size of dataset (that's why `OvO` work well with it)
 
 ### 3.3. [Other Classifier Notebook](nbs/05_other_classifiers.ipynb)
+> CAN BE SKIPPED
 0. Average Metric 
     ```py
     f1_score(y_train_multilabel, y_train_knn_pred, average="macro")
